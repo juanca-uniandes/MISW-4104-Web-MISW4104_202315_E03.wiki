@@ -10,15 +10,15 @@
   <summary>Semana 2</summary>
   
   ### Listado de Historias de Usuarios
-  * [HU 01](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU01) 
-  * [HU 02](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU02) 
-  * [HU 03](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU03) 
-  * [HU 04](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU04) 
-  * [HU 05](HU05) 
-  * [HU 06](HU06)
-  * [HU 07](HU07) 
-  * [HU 08](HU08)
-  * [Prototipo final](prototipo)
+>   * [HU 01](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU01) 
+>   * [HU 02](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU02) 
+>   * [HU 03](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU03) 
+>   * [HU 04](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU04) 
+>   * [HU 05](HU05) 
+>   * [HU 06](HU06)
+>   * [HU 07](HU07) 
+>   * [HU 08](HU08)
+>   * [Prototipo final](prototipo)
 </details>
 
 <details>

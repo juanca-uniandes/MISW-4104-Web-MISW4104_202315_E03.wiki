@@ -21,6 +21,6 @@
 * [Retrospectiva Iteración uno - Emerson Chaparro](Retrospectiva-Iteración-uno-‐-Emerson-Chaparro)
 * [Retrospectiva con técnica DAKI](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/Retrospectiva-con-t%C3%A9cnica-DAKI-Iteraci%C3%B3n-1)
 ## Semana 6
-### [Reglas del Equipo de Desarrollo - Iteración II](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/Reglas-del-Equipo-de-Desarrollo-para-la-Iteracion-2)
+### [Reglas del Equipo de Desarrollo - Iteración II](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/Reglas-del-equipo-de-desarrollo-para-la-Iteraci%C3%B3n-II)
 ## Semana 7
 ## Semana 8

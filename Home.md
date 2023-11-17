@@ -2,7 +2,7 @@ En este repositorio se encuentra la wiki correspondiente a la iteración II del 
 
 ## Consideraciones 
 
-1. Repositorio. [Enlace al repositorio] (https://github.com/MISW-4104-Web/MISW4104_202315_E03)
+1. Repositorio. [Enlace al repositorio](https://github.com/MISW-4104-Web/MISW4104_202315_E03)
 
 2. La rama de desarrollo correspondiente a ```master``` se denomina ```master/equipo_3b```. En esta rama, se continuará incorporando los avances realizados por el equipo a partir de la iteración II y en adelante.
 

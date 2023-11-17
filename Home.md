@@ -8,4 +8,4 @@ En este repositorio se encuentra la wiki correspondiente a la iteración II del 
 
 3. Kanban para realizar el seguimiento de las actividades llevadas a cabo en semanas anteriores. Puedes consultar el progreso y estado de las tareas en el siguiente enlace: [Enlace al Kanban](https://github.com/orgs/MISW-4104-Web/projects/139).
 
-4. Kanban para La iteración II y entregas posteriores [Enlace al Kanban](https://github.com/users/juanca-uniandes/projects/2)
+4. Kanban para La iteración II y entregas posteriores [Enlace al nuevo Kanban](https://github.com/users/juanca-uniandes/projects/2)

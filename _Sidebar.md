@@ -44,7 +44,7 @@
   ### [Reglas del Equipo de Desarrollo Iteración II](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/Reglas-del-equipo-de-desarrollo-para-la-Iteraci%C3%B3n-II)
   
   ### [Listado de Historias de Usuarios](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/Lista-de-historia-de-usuarios-iteraci%C3%B3n-II)
->   * [HU 11](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/HU14) 
+>   * [HU 11](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/HU11) 
 >   * [HU 14]() 
 >   * [HU 16](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/HU16)  
 >   * [HU 18]() 

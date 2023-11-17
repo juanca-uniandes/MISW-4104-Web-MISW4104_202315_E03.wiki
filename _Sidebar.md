@@ -41,7 +41,7 @@
 <details>
   <summary>Semana 6</summary>
   
-  ### [Reglas del Equipo de Desarrollo - Iteración II](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/Reglas-del-equipo-de-desarrollo-para-la-Iteraci%C3%B3n-II)
+  ### [Reglas del Equipo de Desarrollo Iteración II](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/Reglas-del-equipo-de-desarrollo-para-la-Iteraci%C3%B3n-II)
   
   ### Listado de Historias de Usuarios
 </details>

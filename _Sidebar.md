@@ -3,6 +3,7 @@
 ## Semana 1
 ### [Reglas del Equipo de Desarrollo Iteracion I](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/Reglas-del-Equipo-de-Desarrollo-Web) 
 ## Semana 2
+###Listado de Historias de Usuarios
 * [HU 01](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU01) 
 * [HU 02](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU02) 
 * [HU 03](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU03) 

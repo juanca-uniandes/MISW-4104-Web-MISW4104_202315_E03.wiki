@@ -1,0 +1,26 @@
+# Wiki del proyecto
+
+## Semana 1
+### [Reglas del Equipo de Desarrollo](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/Reglas-del-Equipo-de-Desarrollo-Web) 
+## Semana 2
+* [listado de historias de usuario](Listado_hu) 
+* [HU 01](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU01) 
+* [HU 02](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU02) 
+* [HU 03](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU03) 
+* [HU 04](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/HU04) 
+* [HU 05](HU05) 
+* [HU 06](HU06)
+* [HU 07](HU07) 
+* [HU 08](HU08)
+* [Prototipo final](prototipo)
+## Semana 3
+## Semana 4
+## Semana 5
+* [Retrospectiva Iteración uno - Miguel Parra](retrospectiva)
+* [Retrospectiva Iteración uno - Juan Vallejos](Retrospectivan-Iteracion-uno-‐-Juan-Camilo-Vallejos)
+* [Retrospectiva Iteración uno - Emerson Chaparro](Retrospectiva-Iteración-uno-‐-Emerson-Chaparro)
+* [Retrospectiva con técnica DAKI](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/Retrospectiva-con-t%C3%A9cnica-DAKI-Iteraci%C3%B3n-1)
+## Semana 6
+### [Reglas del Equipo de Desarrollo - Iteración 2](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/Reglas-del-Equipo-de-Desarrollo-para-la-Iteracion-2)
+## Semana 7
+## Semana 8

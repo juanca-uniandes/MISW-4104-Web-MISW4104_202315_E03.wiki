@@ -31,9 +31,9 @@
 
 <details>
   <summary>Semana 5</summary>
->   * [Retrospectiva Iteración uno - Juan Vallejos]
->   * [Retrospectiva Iteración uno - Emerson Chaparro]
->   * [Retrospectiva con técnica DAKI]
+>   * Retrospectiva Iteración uno - Juan Vallejos
+>   * Retrospectiva Iteración uno - Emerson Chaparro
+>   * Retrospectiva con técnica DAKI
 </details>
 
 <details>

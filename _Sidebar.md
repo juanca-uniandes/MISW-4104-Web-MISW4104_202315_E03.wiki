@@ -31,10 +31,8 @@
 
 <details>
   <summary>Semana 5</summary>
-  
-  * [Retrospectiva Iteración uno - Miguel Parra](retrospectiva)
-  * [Retrospectiva Iteración uno - Juan Vallejos](Retrospectivan-Iteracion-uno-‐-Juan-Camilo-Vallejos)
-  * [Retrospectiva Iteración uno - Emerson Chaparro](Retrospectiva-Iteración-uno-‐-Emerson-Chaparro)
+  * [Retrospectiva Iteración uno - Juan Vallejos](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/Retrospectivan-Iteracion-uno-%E2%80%90-Juan-Camilo-Vallejos)
+  * [Retrospectiva Iteración uno - Emerson Chaparro](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/Retrospectiva-Iteraci%C3%B3n-uno-%E2%80%90-Emerson-Chaparro)
   * [Retrospectiva con técnica DAKI](https://github.com/MISW-4104-Web/MISW4104_202315_E03/wiki/Retrospectiva-con-t%C3%A9cnica-DAKI-Iteraci%C3%B3n-1)
 </details>
 

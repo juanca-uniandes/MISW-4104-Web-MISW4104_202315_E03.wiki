@@ -13,7 +13,7 @@
 ### **ADD: Mejorar en seguir los tutoriales del profesor**
 | **¿Qué debo empezar a hacer? (ADD)** | **¿Por qué debo empezar a hacer esto?** | **¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?** |
 |--------------------------------------|----------------------------------------|---------------------------------------------------------------------|
-| Mejorar en seguir los tutoriales del profesor | Mejorar la calidad y consistencia en el aprendizaje | Establecer un compromiso de dedicar tiempo regular a seguir los tutoriales proporcionados por el profesor. Evitar depender exclusivamente de tutoriales de YouTube y centrarme en los recursos recomendados en el curso. |
+| Planear mejor mi horario para realizar mejores entregas |  Aunque esta semana estuvo ajustada por la culminación del semestre, creo que pude haber organizado el horario para realizar un mejor entrega  | Mejorar horario de trabajo y aprovechar tiempos libres con el fin de mejorar las entregas. |
 
 ### **KEEP: Mantener mi participación activa y subir Pull Requests (PR)**
 | **¿Qué debo seguir haciendo? (KEEP)** | **¿Por qué quiero seguir haciéndolo?** | **¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?** |

@@ -63,4 +63,6 @@
 
 * [Retrospectiva Estrella de Mar - Juan Camilo Vallejos](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/Retrospectiva,-Juan-Camilo-Vallejos-Semana-VIII)
 
+* [Video presentación final SEMANA VIII](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/Video-presentaci%C3%B3n-final-SEMANA-VIII)
+
 </details>

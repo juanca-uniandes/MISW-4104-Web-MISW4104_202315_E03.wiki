@@ -59,8 +59,8 @@
 <details>
   <summary>Semana 8</summary>
 
->   * [Retrospectiva Estrella de Mar - Emerson Chaparro](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/Retrospectiva-Estrella-de-Mar-%E2%80%90-Emerson-Chaparro)
+* [Retrospectiva Estrella de Mar - Emerson Chaparro](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/Retrospectiva-Estrella-de-Mar-%E2%80%90-Emerson-Chaparro)
 
->   * [Retrospectiva Estrella de Mar - Juan Camilo Vallejos](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/Retrospectiva-Juan-Camilo-Vallejos-Semana-VIII)
+* [Retrospectiva Estrella de Mar - Juan Camilo Vallejos](https://github.com/juanca-uniandes/MISW-4104-Web-MISW4104_202315_E03/wiki/Retrospectiva-Juan-Camilo-Vallejos-Semana-VIII)
 
 </details>

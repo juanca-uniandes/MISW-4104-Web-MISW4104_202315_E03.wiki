@@ -8,7 +8,7 @@
 ### **DROP: Escasez y mala coordinación en las reuniones de planificación del equipo**
 | **¿Qué debo dejar de hacer? (DROP)** | **¿Por qué quiero dejar de hacerlo?** | **¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?** |
 |--------------------------------------|----------------------------------------|-----------------------------------------------------------------|
-| Escasez y mala coordinación en las reuniones de planificación | Buscar una mejora en la coordinación y eficacia de las reuniones de planificación del equipo | Tomar la iniciativa para liderar las reuniones de planificación. Establecer un horario regular para estas reuniones con objetivos claros y agendas preparadas con antelación. Asegurarme de que todos los miembros estén informados y comprometidos con la participación activa. |
+| Empezar a usar librerías o paquetes sin tener en cuenta la documentación | Tomar la iniciativa para liderar las reuniones de planificación. Establecer un horario regular para estas reuniones con objetivos claros y agendas preparadas con antelación. Asegurarme de que todos los miembros estén informados y comprometidos con la participación activa. |
 
 ### **ADD: Mejorar en seguir los tutoriales del profesor**
 | **¿Qué debo empezar a hacer? (ADD)** | **¿Por qué debo empezar a hacer esto?** | **¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?** |
